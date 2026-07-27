@@ -1,0 +1,1 @@
+pyinstaller -F --uac-admin  --icon=icon.png --add-data "icon.png;." game_archive_manager.py
